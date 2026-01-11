@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-inter: var(--font-inter);
+    --color-bg: #ffffff;
+    --color-foreground: #1f2937; /* slate-800 */
+    --color-primary: #6D28D9;
+    --color-primary-foreground: #ffffff;
+    --color-muted: #F5F3FF; /* light purple */
+  }
+
+  * {
+    @apply font-tasa-orbiter;
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-foreground);
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-tasa-orbiter;
+  }
+  
+  button, .btn, a[class*="btn"], nav a, nav button {
+    @apply font-tasa-orbiter;
+  }
+  
+  p, span, div, a, li, td, th, label, input, textarea, select {
+    @apply font-tasa-orbiter;
+  }
+}
+
+@layer components {
+  .font-display {
+    @apply font-tasa-orbiter;
+  }
+  
+  .font-body {
+    @apply font-inter;
+  }
+  
+  /* Primary button utility */
+  .btn-primary {
+    @apply text-white;
+    background-color: var(--color-primary);
+  }
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.8s ease-in-out;
+  }
+  
+  .delay-100 {
+    animation-delay: 0.1s;
+  }
+  
+  .delay-200 {
+    animation-delay: 0.2s;
+  }
+  
+  .delay-300 {
+    animation-delay: 0.3s;
+  }
+  
+  .delay-1000 {
+    animation-delay: 1s;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
